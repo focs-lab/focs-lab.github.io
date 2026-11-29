@@ -3,7 +3,7 @@ title: Programme
 summary: Five days of talks, open problems and discussions at the IndiCS concurrency seminar in Mysore.
 type: seminar
 seminar_page: programme
-lastmod: 2026-11-27
+lastmod: 2026-11-29
 ---
 
 All times are local to Mysore (India Standard Time, UTC+5:30).
@@ -31,9 +31,9 @@ All times are local to Mysore (India Standard Time, UTC+5:30).
 | 11:00–11:45 | Prakash Saivasan |
 | 11:45–12:30 | KC Sivaramakrishnan |
 | 12:30–14:00 | *Lunch* |
-| 14:00–15:30 | Igor Walukiewicz |
+| 14:00–14:45 | Open-problem session |
 | 15:30–16:00 | *Afternoon tea* |
-| 16:00–16:45 | Open-problem session |
+| 16:00–17:00 | Free time |
 | 17:00 onwards | Infosys campus tour |
 
 ## Wednesday, 2 December
