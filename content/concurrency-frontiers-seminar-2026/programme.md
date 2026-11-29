@@ -31,7 +31,7 @@ All times are local to Mysore (India Standard Time, UTC+5:30).
 | 11:00–11:45 | Prakash Saivasan |
 | 11:45–12:30 | KC Sivaramakrishnan |
 | 12:30–14:00 | *Lunch* |
-| 14:00–14:45 | Open-problem session |
+| 14:00–15:30 | Open-problem session |
 | 15:30–16:00 | *Afternoon tea* |
 | 16:00 onwards | Infosys campus tour |
 
