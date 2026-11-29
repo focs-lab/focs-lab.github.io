@@ -33,8 +33,7 @@ All times are local to Mysore (India Standard Time, UTC+5:30).
 | 12:30–14:00 | *Lunch* |
 | 14:00–14:45 | Open-problem session |
 | 15:30–16:00 | *Afternoon tea* |
-| 16:00–17:00 | Free time |
-| 17:00 onwards | Infosys campus tour |
+| 16:00 onwards | Infosys campus tour |
 
 ## Wednesday, 2 December
 
