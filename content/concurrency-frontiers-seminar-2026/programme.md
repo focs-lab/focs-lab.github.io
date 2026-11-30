@@ -3,7 +3,7 @@ title: Programme
 summary: Five days of talks, open problems and discussions at the IndiCS concurrency seminar in Mysore.
 type: seminar
 seminar_page: programme
-lastmod: 2026-11-29
+lastmod: 2026-11-30
 ---
 
 All times are local to Mysore (India Standard Time, UTC+5:30).
@@ -13,7 +13,7 @@ All times are local to Mysore (India Standard Time, UTC+5:30).
 | Time (IST) | Speaker or activity |
 | --- | --- |
 | 09:00–09:30 | Opening remarks |
-| 09:30–10:15 | Anca Muscholl |
+| 09:30–10:15 | Anca Muscholl: *Distributed synthesis, well-quasi-orders and memory for games* |
 | 10:15–11:00 | *Morning tea* |
 | 11:00–11:45 | Ankush Das |
 | 11:45–12:30 | Kartik Nagar |
