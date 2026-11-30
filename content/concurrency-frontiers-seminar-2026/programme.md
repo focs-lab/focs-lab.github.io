@@ -16,7 +16,7 @@ All times are local to Mysore (India Standard Time, UTC+5:30).
 | 09:30–10:15 | Anca Muscholl: *Distributed synthesis, well-quasi-orders and memory for games* |
 | 10:15–11:00 | *Morning tea* |
 | 11:00–11:45 | Ankush Das: *Permission Types for Disjointness Reasoning* |
-| 11:45–12:30 | Kartik Nagar |
+| 11:45–12:30 | Kartik Nagar: *Defining Replication-Aware Linearizability* |
 | 12:30–14:00 | *Lunch* |
 | 14:00–15:30 | Kostis Sagonas |
 | 15:30–16:00 | *Afternoon tea* |
