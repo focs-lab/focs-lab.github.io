@@ -10,6 +10,8 @@ All times are local to Mysore (India Standard Time, UTC+5:30).
 
 ## Monday, 30 November
 
+**Session chair:** Michael Schwarz
+
 | Time (IST) | Speaker or activity |
 | --- | --- |
 | 09:00–09:30 | Opening remarks |
@@ -24,6 +26,8 @@ All times are local to Mysore (India Standard Time, UTC+5:30).
 
 ## Tuesday, 1 December
 
+**Session chair:** Govind R
+
 | Time (IST) | Speaker or activity |
 | --- | --- |
 | 09:30–10:15 | Raghavan, Head of Marketing and Applied Research Centre at ICETS |
@@ -36,6 +40,8 @@ All times are local to Mysore (India Standard Time, UTC+5:30).
 | 16:00 onwards | Infosys campus tour |
 
 ## Wednesday, 2 December
+
+**Session chair:** Kartik Nagar
 
 | Time (IST) | Speaker or activity |
 | --- | --- |
@@ -50,6 +56,8 @@ All times are local to Mysore (India Standard Time, UTC+5:30).
 
 ## Thursday, 3 December
 
+**Session chair:** KC Sivaramakrishnan
+
 | Time (IST) | Speaker or activity |
 | --- | --- |
 | 09:00–10:30 | Suresh Jagannathan |
@@ -60,6 +68,8 @@ All times are local to Mysore (India Standard Time, UTC+5:30).
 | 14:00–19:00 | Free afternoon. Participants can make their own plans to explore Mysore. |
 
 ## Friday, 4 December
+
+**Session chair:** Ankush Das
 
 | Time (IST) | Speaker or activity |
 | --- | --- |
