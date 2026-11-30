@@ -26,12 +26,12 @@ All times are local to Mysore (India Standard Time, UTC+5:30).
 
 | Time (IST) | Speaker or activity |
 | --- | --- |
-| 09:00–10:30 | Mahesh Viswanathan |
+| 09:30–10:15 | Raghavan, Head of Marketing and Applied Research Centre at ICETS |
 | 10:30–11:00 | *Morning tea* |
 | 11:00–11:45 | Prakash Saivasan |
 | 11:45–12:30 | KC Sivaramakrishnan |
 | 12:30–14:00 | *Lunch* |
-| 14:00–15:30 | Open-problem session |
+| 14:00–15:30 | Mahesh Viswanathan |
 | 15:30–16:00 | *Afternoon tea* |
 | 16:00 onwards | Infosys campus tour |
 
@@ -46,7 +46,7 @@ All times are local to Mysore (India Standard Time, UTC+5:30).
 | 12:30–14:00 | *Lunch* |
 | 14:00–15:30 | Thomas Wies |
 | 15:30–16:00 | *Afternoon tea* |
-| 16:00–17:00 | Session with the Infosys organizers |
+| 16:00–17:00 | Open-problem session |
 
 ## Thursday, 3 December
 
