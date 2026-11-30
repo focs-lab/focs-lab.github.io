@@ -13,7 +13,7 @@ All times are local to Mysore (India Standard Time, UTC+5:30).
 | Time (IST) | Speaker or activity |
 | --- | --- |
 | 09:00–09:30 | Opening remarks |
-| 09:30–10:15 | Anca Muscholl: *Distributed synthesis, well-quasi-orders and memory for games* |
+| 09:30–10:15 | Anca Muscholl: *Distributed synthesis, well-quasi-orders and memory for games* · [Slides (PDF)](/concurrency-frontiers-seminar-2026/slides/anca-muscholl-distributed-synthesis.pdf) |
 | 10:15–11:00 | *Morning tea* |
 | 11:00–11:45 | Ankush Das: *Permission Types for Disjointness Reasoning* · [Slides (PDF)](/concurrency-frontiers-seminar-2026/slides/ankush-das-permission-types.pdf) |
 | 11:45–12:30 | Kartik Nagar: *Defining Replication-Aware Linearizability* |
