@@ -20,7 +20,7 @@ All times are local to Mysore (India Standard Time, UTC+5:30).
 | 11:00–11:45 | Ankush Das: *Permission Types for Disjointness Reasoning* · [Slides (PDF)](/concurrency-frontiers-seminar-2026/slides/ankush-das-permission-types.pdf) |
 | 11:45–12:30 | Kartik Nagar: *Defining Replication-Aware Linearizability* · [Slides (PDF)](/concurrency-frontiers-seminar-2026/slides/kartik-nagar-replication-aware-linearizability.pdf) |
 | 12:30–14:00 | *Lunch* |
-| 14:00–15:30 | Kostis Sagonas |
+| 14:00–15:30 | Kostis Sagonas: *Optimal Algorithms for Dynamic Partial Order Reduction* · [Slides (PDF)](/concurrency-frontiers-seminar-2026/slides/kostis-sagonas-optimal-dpor.pdf) |
 | 15:30–16:00 | *Afternoon tea* |
 | 16:00–16:45 | Manas Thakur |
 
