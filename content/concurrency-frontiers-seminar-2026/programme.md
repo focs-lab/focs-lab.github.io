@@ -33,7 +33,7 @@ All times are local to Mysore (India Standard Time, UTC+5:30).
 | 09:30–10:15 | Raghavan, Head of Marketing and Applied Research Centre at ICETS |
 | 10:30–11:00 | *Morning tea* |
 | 11:00–11:45 | Prakash Saivasan: *Parameterized Reachability for Register Machines with Data* |
-| 11:45–12:30 | KC Sivaramakrishnan |
+| 11:45–12:30 | KC Sivaramakrishnan: *The unreasonable effectiveness of vibe proving for bug finding* |
 | 12:30–14:00 | *Lunch* |
 | 14:00–15:30 | Mahesh Viswanathan |
 | 15:30–16:00 | *Afternoon tea* |
