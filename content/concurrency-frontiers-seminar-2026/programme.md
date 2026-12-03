@@ -35,7 +35,7 @@ All times are local to Mysore (India Standard Time, UTC+5:30).
 | 11:00–11:45 | Prakash Saivasan: *Parameterized Reachability for Register Machines with Data* · [Slides (HTML)](/concurrency-frontiers-seminar-2026/slides/pfreach-talk.html) |
 | 11:45–12:30 | KC Sivaramakrishnan: *The Unreasonable Effectiveness of Vibeproving for Bug Finding* — Auditing the OCaml 5 runtime system · [Slides (PDF)](/concurrency-frontiers-seminar-2026/slides/kc-sivaramakrishnan-vibeproving.pdf) |
 | 12:30–14:00 | *Lunch* |
-| 14:00–15:30 | Mahesh Viswanathan |
+| 14:00–15:30 | Mahesh Viswanathan: *Making Predictive Analysis Scale* — Compression, Selective Analysis, and Windowing · [Slides (PDF)](/concurrency-frontiers-seminar-2026/slides/mahesh-viswanathan-making-predictive-analysis-scale.pdf) |
 | 15:30–16:00 | *Afternoon tea* |
 | 16:00 onwards | Infosys campus tour |
 
