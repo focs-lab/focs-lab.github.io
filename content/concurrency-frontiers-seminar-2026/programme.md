@@ -47,7 +47,7 @@ All times are local to Mysore (India Standard Time, UTC+5:30).
 | --- | --- |
 | 09:00–10:30 | Rupak Majumdar |
 | 10:30–11:00 | *Morning tea* |
-| 11:00–11:45 | Michael Schwarz |
+| 11:00–11:45 | Michael Schwarz: *Validating Concurrent Correctness Witnesses with Ghosts by Thread-Modular Abstract Interpretation* · [Slides (PDF)](/concurrency-frontiers-seminar-2026/slides/michael-schwarz-validating-witnesses.pdf) |
 | 11:45–12:30 | B. Srivathsan |
 | 12:30–14:00 | *Lunch* |
 | 14:00–15:30 | Thomas Wies |
