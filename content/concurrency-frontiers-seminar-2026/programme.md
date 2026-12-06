@@ -73,7 +73,7 @@ All times are local to Mysore (India Standard Time, UTC+5:30).
 
 | Time (IST) | Speaker or activity |
 | --- | --- |
-| 09:00–09:45 | Omkar Tuppe |
+| 09:00–09:45 | Omkar Tuppe: *GPUMC: A Stateless Model Checker for GPU Weak Memory Concurrency* · [Slides (PDF)](/concurrency-frontiers-seminar-2026/slides/omkar-tuppe-gpumc.pdf) |
 | 09:45–10:30 | Abhijith R Nair |
 | 10:30–11:00 | *Morning tea* |
 | 11:00 | Seminar ends |
