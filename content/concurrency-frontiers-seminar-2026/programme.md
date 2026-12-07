@@ -45,7 +45,7 @@ All times are local to Mysore (India Standard Time, UTC+5:30).
 
 | Time (IST) | Speaker or activity |
 | --- | --- |
-| 09:00–10:30 | Rupak Majumdar |
+| 09:00–10:30 | Rupak Majumdar: *Research in the Age of AI* · [Handwritten note (PDF)](/concurrency-frontiers-seminar-2026/slides/rupak-majumdar-research-in-the-age-of-ai.pdf) |
 | 10:30–11:00 | *Morning tea* |
 | 11:00–11:45 | Michael Schwarz: *Validating Concurrent Correctness Witnesses with Ghosts by Thread-Modular Abstract Interpretation* · [Slides (PDF)](/concurrency-frontiers-seminar-2026/slides/michael-schwarz-validating-witnesses.pdf) |
 | 11:45–12:30 | B. Srivathsan |
