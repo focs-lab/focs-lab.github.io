@@ -9,7 +9,7 @@
   {{- $label := .Params.venue_key | default (.Params.publication_short | default .Params.publication) -}}
   {{- $venue := .RelPermalink -}}
   {{- with $label -}}
-    {{- $venue = lower (strings.TrimSpace (replaceRE `[[:space:]]+` " " (replace . "*" ""))) -}}
+    {{- $venue = lower (strings.Trim (replaceRE `[[:space:]]+` " " (replace . "*" "")) " ") -}}
   {{- end -}}
   {{- $key := printf "%s|%s" (.Date.Format "2006") $venue -}}
   {{- $group := $groups.Get $key | default (slice) -}}
