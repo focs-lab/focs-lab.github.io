@@ -7,7 +7,7 @@
     "umang",
     "Prateek Saxena"
   ],
-  "date": "2027-01-01",
+  "date": "2027-03-22",
   "url": "/publication/safe-but-not-secure/",
   "publication_types": [
     "paper-conference"

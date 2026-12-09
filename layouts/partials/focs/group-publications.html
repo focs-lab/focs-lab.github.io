@@ -1,0 +1,25 @@
+{{- /*
+  Keep publications from the same venue and year together. The newest paper
+  determines each group's position, and papers within a group keep date order.
+  Use venue_key only when different display labels should denote the same venue.
+*/ -}}
+{{- $groups := newScratch -}}
+{{- $keys := slice -}}
+{{- range . -}}
+  {{- $label := .Params.venue_key | default (.Params.publication_short | default .Params.publication) -}}
+  {{- $venue := .RelPermalink -}}
+  {{- with $label -}}
+    {{- $venue = lower (strings.TrimSpace (replaceRE `[[:space:]]+` " " (replace . "*" ""))) -}}
+  {{- end -}}
+  {{- $key := printf "%s|%s" (.Date.Format "2006") $venue -}}
+  {{- $group := $groups.Get $key | default (slice) -}}
+  {{- if not $group -}}
+    {{- $keys = $keys | append $key -}}
+  {{- end -}}
+  {{- $groups.Set $key (append (slice .) $group) -}}
+{{- end -}}
+{{- $ordered := slice -}}
+{{- range $keys -}}
+  {{- $ordered = append ($groups.Get .) $ordered -}}
+{{- end -}}
+{{- return $ordered -}}
