@@ -22,6 +22,10 @@
       "url": "https://arxiv.org/abs/2509.05586"
     },
     {
+      "name": "Lean formalization (external)",
+      "url": "https://google-deepmind.github.io/formal-papers/#/abs/2509.05586"
+    },
+    {
       "name": "Media Coverage",
       "url": "https://www.comp.nus.edu.sg/bytes/nus-computing-student-receives-first-prize-for-undergraduate-final-year-project/"
     },
