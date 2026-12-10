@@ -20,8 +20,13 @@
     {
       "name": "ArXiv",
       "url": "https://arxiv.org/abs/2512.05555"
+    },
+    {
+      "name": "ACM Digital Library",
+      "url": "https://dl.acm.org/doi/10.1145/3828523.3857050"
     }
-  ]
+  ],
+  "doi": "10.1145/3828523.3857050"
 }
 
-To appear at ATC 2026.
+Published in the [ATC 2026 proceedings](https://dl.acm.org/doi/10.1145/3828523.3857050).

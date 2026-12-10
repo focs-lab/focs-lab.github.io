@@ -1,5 +1,5 @@
 {
-  "title": "Beyond Locks and Thread IDs: Static Data Race Detection Off The Beaten Path",
+  "title": "Beyond Locks and Thread IDs: Static Data Race Detection Off the Beaten Path",
   "authors": [
     "Daniel Bund",
     "Julian Erhard",
@@ -19,8 +19,13 @@
     {
       "name": "ArXiv",
       "url": "https://arxiv.org/abs/2609.00246v1"
+    },
+    {
+      "name": "Springer",
+      "url": "https://link.springer.com/chapter/10.1007/978-981-92-8387-3_4"
     }
-  ]
+  ],
+  "doi": "10.1007/978-981-92-8387-3_4"
 }
 
-To appear at APLAS 2026.
+Published in the [APLAS 2026 proceedings](https://link.springer.com/chapter/10.1007/978-981-92-8387-3_4).
