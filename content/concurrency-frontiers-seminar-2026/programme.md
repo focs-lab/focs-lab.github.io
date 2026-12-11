@@ -60,7 +60,7 @@ All times are local to Mysore (India Standard Time, UTC+5:30).
 
 | Time (IST) | Speaker or activity |
 | --- | --- |
-| 09:00–10:30 | Suresh Jagannathan |
+| 09:00–10:30 | Suresh Jagannathan: *Property-Guided Synthesis of Concurrency Infrastructure* · [Slides (PDF)](/concurrency-frontiers-seminar-2026/slides/suresh-jagannathan-property-guided-synthesis.pdf) |
 | 10:30–11:00 | *Morning tea* |
 | 11:00–11:45 | Govind R: *On the Verification Problem of Remote Direct Memory Access Programs* · [Slides (PDF)](/concurrency-frontiers-seminar-2026/slides/govind-r-rdma.pdf) |
 | 11:45–12:30 | Sanchari Sil: *Complexity of Consistency Testing under Weak Memory Models* · [Slides (PDF)](/concurrency-frontiers-seminar-2026/slides/sanchari-sil-consistency-testing.pdf) |
