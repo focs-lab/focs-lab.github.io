@@ -104,6 +104,7 @@ h1, h2 { color: var(--ink); font-weight: 650; }
 
 /* Anchor the stitch to the final letter, including when a heading wraps. */
 .title-stitch {
+  --stitch-width: clamp(52px, 5vw, 68px);
   display: inline-block;
   position: relative;
   width: 0;
@@ -115,9 +116,36 @@ h1, h2 { color: var(--ink); font-weight: 650; }
   position: absolute;
   right: 0;
   top: .25em;
-  width: clamp(52px, 5vw, 68px);
+  width: var(--stitch-width);
   aspect-ratio: 72 / 16;
   background: url("/concurrency-frontiers-seminar-2026/kasuti-title-stitch.png") center / contain no-repeat;
+}
+/* A single spark follows the centre of the overview title's embroidered band. */
+#seminar-title .title-stitch::before {
+  content: "";
+  position: absolute;
+  z-index: 1;
+  right: calc(var(--stitch-width) - 4px);
+  top: calc(.25em + var(--stitch-width) / 9 - 2px);
+  width: 18px;
+  height: 4px;
+  border-radius: 50%;
+  background:
+    radial-gradient(circle at calc(100% - 2px) 50%, #2877db 0 2px, transparent 2.1px),
+    linear-gradient(to right, transparent, #6da8ed);
+  opacity: 0;
+  pointer-events: none;
+}
+#seminar-title .title-stitch.is-sparking::before {
+  animation: title-stitch-spark 1.8s ease-in-out;
+}
+@keyframes title-stitch-spark {
+  0% { transform: translateX(0); opacity: 0; }
+  15%, 80% { opacity: 1; }
+  100% { transform: translateX(calc(var(--stitch-width) - 4px)); opacity: 0; }
+}
+@media (prefers-reduced-motion: reduce), (forced-colors: active) {
+  #seminar-title .title-stitch::before { display: none; animation: none; }
 }
 .programme-link { display: inline-flex; align-items: center; justify-content: space-between; gap: 26px; padding: 11px 17px; color: var(--paper); background: var(--ink); font-weight: 600; font-size: 1rem; text-decoration: none; }
 .programme-link span { font: 1.25rem/1 var(--sans); }
