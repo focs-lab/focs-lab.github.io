@@ -29,7 +29,14 @@
   <a class="skip-link" href="#main-content">Skip to content</a>
   <header class="masthead shell">
     <a class="signature" href="{{ $base }}" aria-label="IndiCS 2026 seminar home">
-      <span class="trace-mark" aria-hidden="true"><i></i><i></i><i></i></span>
+      <svg class="trace-mark" viewBox="0 0 39 35" width="39" height="35" aria-hidden="true" focusable="false">
+        <path class="trace-lines" d="M0 9H32 M4 17.5H35 M9 26H39" />
+        <path class="trace-message" pathLength="1" d="M23 19L29 24" />
+        <path class="trace-arrowhead" d="M25.5 23.8L29 24L28.2 20.6" />
+        <circle class="trace-node trace-node-top" cx="24" cy="9" r="3" />
+        <circle class="trace-node trace-node-middle" cx="12.6" cy="17.5" r="3" />
+        <circle class="trace-node trace-node-bottom" cx="28.8" cy="26" r="3" />
+      </svg>
       <span class="wordmark">IndiCS</span><span class="wordmark-year">2026</span>
     </a>
     <nav class="tabs" aria-label="Seminar pages">
@@ -45,5 +52,25 @@
       <a href="{{ $base }}#organizers">Contact the organizers</a>
     </div>
   </footer>
+  <script>
+    (() => {
+      const signature = document.querySelector(".signature");
+      const mark = signature.querySelector(".trace-mark");
+      const motion = window.matchMedia("(prefers-reduced-motion: reduce), (forced-colors: active)");
+      function playExecution() {
+        if (!motion.matches) mark.classList.add("is-running");
+      }
+      signature.addEventListener("pointerenter", event => {
+        if (event.pointerType !== "touch") playExecution();
+      });
+      signature.addEventListener("focus", () => {
+        if (signature.matches(":focus-visible")) playExecution();
+      });
+      mark.addEventListener("animationend", event => {
+        if (event.animationName === "trace-top") mark.classList.remove("is-running");
+      });
+      motion.addEventListener("change", () => mark.classList.remove("is-running"));
+    })();
+  </script>
 </body>
 </html>
