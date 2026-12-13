@@ -24,6 +24,8 @@
   <link rel="preload" as="font" type="font/woff2" crossorigin href="{{ $base }}type/source-sans-3.woff2">
   {{ $style := resources.Get "css/seminar2026.css" | minify | fingerprint }}
   <link rel="stylesheet" href="{{ $style.RelPermalink }}" integrity="{{ $style.Data.Integrity }}">
+  {{ $animations := resources.Get "js/seminar2026.js" | minify | fingerprint }}
+  <script src="{{ $animations.RelPermalink }}" integrity="{{ $animations.Data.Integrity }}" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main-content">Skip to content</a>
@@ -52,25 +54,5 @@
       <a href="{{ $base }}#organizers">Contact the organizers</a>
     </div>
   </footer>
-  <script>
-    (() => {
-      const signature = document.querySelector(".signature");
-      const mark = signature.querySelector(".trace-mark");
-      const motion = window.matchMedia("(prefers-reduced-motion: reduce), (forced-colors: active)");
-      function playExecution() {
-        if (!motion.matches) mark.classList.add("is-running");
-      }
-      signature.addEventListener("pointerenter", event => {
-        if (event.pointerType !== "touch") playExecution();
-      });
-      signature.addEventListener("focus", () => {
-        if (signature.matches(":focus-visible")) playExecution();
-      });
-      mark.addEventListener("animationend", event => {
-        if (event.animationName === "trace-top") mark.classList.remove("is-running");
-      });
-      motion.addEventListener("change", () => mark.classList.remove("is-running"));
-    })();
-  </script>
 </body>
 </html>

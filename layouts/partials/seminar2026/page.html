@@ -138,29 +138,5 @@
   window.addEventListener("hashchange", followSeminarBookmark);
   followSeminarBookmark();
 
-  // Play once on arrival; hovering the final title line replays the same pass.
-  (() => {
-    const stitch = document.querySelector("#seminar-title .title-stitch");
-    const motion = window.matchMedia("(prefers-reduced-motion: reduce), (forced-colors: active)");
-    let arrival;
-    let played = false;
-    function playSpark() {
-      window.clearTimeout(arrival);
-      played = true;
-      if (!motion.matches) stitch.classList.add("is-sparking");
-    }
-    window.addEventListener("load", () => {
-      if (!played) arrival = window.setTimeout(playSpark, 350);
-    }, { once: true });
-    stitch.parentElement.addEventListener("pointerenter", playSpark);
-    stitch.addEventListener("pointerenter", playSpark);
-    stitch.addEventListener("animationend", event => {
-      if (event.animationName === "title-stitch-spark") stitch.classList.remove("is-sparking");
-    });
-    motion.addEventListener("change", () => {
-      window.clearTimeout(arrival);
-      stitch.classList.remove("is-sparking");
-    });
-  })();
 </script>
 {{ end }}

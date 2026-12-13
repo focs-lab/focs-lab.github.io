@@ -65,11 +65,18 @@ h1, h2 { color: var(--ink); font-weight: 650; }
 .trace-message, .trace-arrowhead { opacity: 0; stroke-width: 1.1; stroke-linecap: round; stroke-linejoin: round; }
 .trace-message { stroke-dasharray: 1; stroke-dashoffset: 1; }
 /* Advance, send a message, then restore the resting mark in one short pass. */
-.trace-mark.is-running .trace-node-top { animation: trace-top 2s ease-in-out; }
-.trace-mark.is-running .trace-node-middle { animation: trace-middle 2s ease-in-out; }
-.trace-mark.is-running .trace-node-bottom { animation: trace-bottom 2s ease-in-out; }
-.trace-mark.is-running .trace-message { animation: trace-message 2s ease-in-out; }
-.trace-mark.is-running .trace-arrowhead { animation: trace-arrowhead 2s ease-in-out; }
+.signature:focus-visible .trace-node-top { animation: trace-top 2s ease-in-out; }
+.signature:focus-visible .trace-node-middle { animation: trace-middle 2s ease-in-out; }
+.signature:focus-visible .trace-node-bottom { animation: trace-bottom 2s ease-in-out; }
+.signature:focus-visible .trace-message { animation: trace-message 2s ease-in-out; }
+.signature:focus-visible .trace-arrowhead { animation: trace-arrowhead 2s ease-in-out; }
+@media (hover: hover) {
+  .signature:hover .trace-node-top { animation: trace-top 2s ease-in-out; }
+  .signature:hover .trace-node-middle { animation: trace-middle 2s ease-in-out; }
+  .signature:hover .trace-node-bottom { animation: trace-bottom 2s ease-in-out; }
+  .signature:hover .trace-message { animation: trace-message 2s ease-in-out; }
+  .signature:hover .trace-arrowhead { animation: trace-arrowhead 2s ease-in-out; }
+}
 @keyframes trace-top {
   0%, 10% { transform: translateX(0); }
   30%, 60% { transform: translateX(3px); }
@@ -105,7 +112,7 @@ h1, h2 { color: var(--ink); font-weight: 650; }
   72%, 100% { opacity: 0; }
 }
 @media (prefers-reduced-motion: reduce), (forced-colors: active) {
-  .trace-mark.is-running > * { animation: none !important; }
+  .trace-mark > * { animation: none !important; }
 }
 .masthead { min-height: 81px; display: flex; justify-content: space-between; align-items: center; gap: 24px; border-bottom: 1.5px solid var(--ink); }
 .signature { display: inline-flex; align-items: center; gap: 10px; color: var(--ink); text-decoration: none; }
@@ -157,8 +164,8 @@ h1, h2 { color: var(--ink); font-weight: 650; }
   aspect-ratio: 72 / 16;
   background: url("/concurrency-frontiers-seminar-2026/kasuti-title-stitch.png") center / contain no-repeat;
 }
-/* A single spark follows the centre of the overview title's embroidered band. */
-#seminar-title .title-stitch::before {
+/* A single spark follows the centre of each page title's embroidered band. */
+.title-stitch::before {
   content: "";
   position: absolute;
   z-index: 1;
@@ -173,7 +180,7 @@ h1, h2 { color: var(--ink); font-weight: 650; }
   opacity: 0;
   pointer-events: none;
 }
-#seminar-title .title-stitch.is-sparking::before {
+.title-stitch.is-sparking::before {
   animation: title-stitch-spark 1.8s ease-in-out;
 }
 @keyframes title-stitch-spark {
@@ -182,7 +189,7 @@ h1, h2 { color: var(--ink); font-weight: 650; }
   100% { transform: translateX(calc(var(--stitch-width) - 4px)); opacity: 0; }
 }
 @media (prefers-reduced-motion: reduce), (forced-colors: active) {
-  #seminar-title .title-stitch::before { display: none; animation: none; }
+  .title-stitch::before { display: none; animation: none !important; }
 }
 .programme-link { display: inline-flex; align-items: center; justify-content: space-between; gap: 26px; padding: 11px 17px; color: var(--paper); background: var(--ink); font-weight: 600; font-size: 1rem; text-decoration: none; }
 .programme-link span { font: 1.25rem/1 var(--sans); }
@@ -335,7 +342,7 @@ tbody td, tbody th { padding: 9px 14px 9px 0; vertical-align: baseline; }
   .footer-inner { align-items: start; flex-wrap: wrap; gap: 6px 18px; padding-block: 16px; }
 }
 @media print {
-  .trace-mark.is-running > * { animation: none !important; }
+  .trace-mark > * { animation: none !important; }
   :root { --paper: white; --ink: black; --body: black; --muted: #333; --link: #222; }
   body { padding: 0; }
   body::before, .title-stitch { display: none; }
