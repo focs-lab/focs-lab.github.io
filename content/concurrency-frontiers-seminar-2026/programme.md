@@ -52,7 +52,7 @@ All times are local to Mysore (India Standard Time, UTC+5:30).
 | 12:30–14:00 | *Lunch* |
 | 14:00–15:30 | Thomas Wies |
 | 15:30–16:00 | *Afternoon tea* |
-| 16:00–17:00 | Open-problem session |
+| 16:00–17:00 | Open-problem session · [Open problems (PDF)](/concurrency-frontiers-seminar-2026/open-problems.pdf) · [Session transcript (PDF)](/concurrency-frontiers-seminar-2026/open-problem-session-transcript.pdf) |
 
 ## Thursday, 3 December
 
