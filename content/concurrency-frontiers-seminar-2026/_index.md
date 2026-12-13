@@ -11,10 +11,6 @@ We are bringing together researchers who test and verify concurrent and distribu
 
 This meeting is part of [ACM India’s IndiCS seminar series](https://india.acm.org/research/indics). We thank ACM India and Infosys for supporting the seminar.
 
-## Seminar photos {#photos}
-
-[View the seminar photo album on Google Photos](https://photos.app.goo.gl/2FRgywxeWjEBFkmz7).
-
 ## Organizers {#organizers}
 
 **[Krishna S.](https://www.cse.iitb.ac.in/~krishnas/)** · Indian Institute of Technology Bombay\

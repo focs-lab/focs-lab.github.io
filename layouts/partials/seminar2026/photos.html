@@ -1,0 +1,28 @@
+<section class="seminar-photos" id="photos" aria-labelledby="photos-title">
+  <div class="photos-heading">
+    <h2 id="photos-title">Moments from the seminar</h2>
+    <a class="photos-album-link" href="https://photos.app.goo.gl/2FRgywxeWjEBFkmz7">View all photos on Google Photos</a>
+  </div>
+  <div class="photo-collage">
+    {{ range slice
+      (dict "file" "audience" "label" "Audience listening" "alt" "Seminar participants listening to a talk around tables in the conference room.")
+      (dict "file" "speaker" "label" "A talk in progress" "alt" "A speaker explaining an idea with an open-hand gesture in front of a projected slide.")
+      (dict "file" "flipchart" "label" "Discussion at the flipchart" "alt" "A participant using a marker and hand gestures to explain a diagram on a flipchart.")
+      (dict "file" "presentation" "label" "Presenting research" "alt" "A speaker gesturing toward a projected slide with coloured diagrams of program traces.")
+      (dict "file" "coffee" "label" "Conversations over coffee" "alt" "Three participants talking over coffee beside windows overlooking greenery.")
+    }}
+      {{ $original := resources.Get (printf "seminar2026/photos/%s.jpg" .file) }}
+      {{ $small := $original.Resize "600x webp q82" }}
+      {{ $large := $original.Resize "1200x webp q85" }}
+      {{ $full := $original.Fit "1800x1800 webp q88" }}
+      {{ $sizes := "(max-width: 680px) calc((100vw - 46px) / 2), (max-width: 850px) calc((100vw - 90px) / 4), 280px" }}
+      {{ if eq .file "audience" }}
+        {{ $sizes = "(max-width: 680px) calc(100vw - 36px), (max-width: 850px) calc((100vw - 70px) / 2), 590px" }}
+      {{ end }}
+      <a class="photo-tile photo-{{ .file }}" href="{{ $full.RelPermalink }}" aria-label="Open larger photo: {{ .label }}">
+        <img src="{{ $large.RelPermalink }}" srcset="{{ $small.RelPermalink }} 600w, {{ $large.RelPermalink }} 1200w" sizes="{{ $sizes }}" width="{{ $large.Width }}" height="{{ $large.Height }}" alt="{{ .alt }}" loading="lazy" decoding="async">
+      </a>
+    {{ end }}
+  </div>
+  <p class="photos-caption">Talks, discussions, and conversations at Infosys Mysore. Select a photo to enlarge it.</p>
+</section>
